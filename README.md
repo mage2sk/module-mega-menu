@@ -6,6 +6,8 @@ It is aimed at merchants who want to manage navigation without editing theme fil
 
 Product page: [Magento 2 Mega Menu](https://kishansavaliya.com/magento-2-mega-menu.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Menus are managed in an admin grid ("Menu Items") with keyword search (title or identifier), filters, mass Enable, Disable and Delete, and create, edit, duplicate, delete, export and import actions.
@@ -242,7 +244,7 @@ After removal the six `panth_megamenu_*` tables, the configuration rows under `p
 ## Support
 
 - Product page: [Magento 2 Mega Menu](https://kishansavaliya.com/magento-2-mega-menu.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-mega-menu/issues)
 
