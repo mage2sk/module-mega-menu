@@ -75,7 +75,7 @@ class Collection extends AbstractCollection
 
             if ($currentParentId === $parentId || ($parentId === null && $currentParentId === null)) {
                 $items[] = $item;
-            } elseif (isset($itemsById[$currentParentId])) {
+            } elseif ($currentParentId !== null && isset($itemsById[$currentParentId])) {
                 $parent = $itemsById[$currentParentId];
                 $children = $parent->getChildren();
                 $children[] = $item;
