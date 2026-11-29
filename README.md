@@ -244,7 +244,7 @@ After removal the six `panth_megamenu_*` tables, the configuration rows under `p
 ## Support
 
 - Product page: [Magento 2 Mega Menu](https://kishansavaliya.com/magento-2-mega-menu.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-mega-menu/issues)
 
