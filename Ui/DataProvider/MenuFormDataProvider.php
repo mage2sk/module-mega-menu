@@ -66,7 +66,7 @@ class MenuFormDataProvider extends AbstractDataProvider
                     $menuData['items_json'] = '[]';
                 }
 
-                $this->loadedData[$menu->getId()] = $menuData;
+                $this->loadedData[$menu->getId() ?? ''] = $menuData;
                 $this->dataPersistor->clear('panth_megamenu_menu');
             }
         } catch (\Exception $e) {
